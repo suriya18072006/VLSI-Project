@@ -1,0 +1,54 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suriya Shop</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Suriya Shop</h1>
+    <input type="text" id="search" placeholder="Search products..." />
+    <button id="cart-btn">🛒 Cart (<span id="cart-count">0</span>)</button>
+  </header>
+
+  <main id="main-content">
+    <section id="product-list" class="active">
+      <h2>Products</h2>
+      <div id="products" class="grid"></div>
+    </section>
+
+    <section id="cart" class="hidden">
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <div id="cart-summary"></div>
+      <button id="checkout-btn">Checkout</button>
+      <button id="back-to-shop">Back to Shop</button>
+    </section>
+
+    <section id="checkout" class="hidden">
+      <h2>Checkout</h2>
+      <form id="checkout-form">
+        <label>Name: <input type="text" id="name" required></label><br>
+        <label>Email: <input type="email" id="email" required></label><br>
+        <label>Address: <input type="text" id="address" required></label><br>
+        <button type="submit">Place Order</button>
+      </form>
+      <button id="back-to-cart">Back to Cart</button>
+    </section>
+
+    <section id="order-confirmation" class="hidden">
+      <h2>Order Placed Successfully 🎉</h2>
+      <p>Thank you for shopping with us!</p>
+      <button id="back-home">Back to Shop</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Suriya Shop — Demo E-Commerce Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
